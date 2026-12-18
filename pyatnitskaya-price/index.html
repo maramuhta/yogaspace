@@ -1,11 +1,11 @@
 <!DOCTYPE html>
+
 <html lang="ru">
 <head>
-<meta charset="UTF-8">
-<meta name="robots" content="noindex, nofollow">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Прайс — Yoga Space Пятницкая</title>
-<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&amp;family=Montserrat:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -227,327 +227,243 @@
   .time-card.unavail { border-color: #f0d0d0; }
   .time-card.unavail .time-card-time { color: #d94f4f; }
   .time-card.partial .time-card-time { color: #F0803B; }
+
+.table-wrap .price-table {min-width: 720px;} .price-table td {white-space: normal;} .price-table .price-per {white-space:nowrap;}
+.rental-wrap .price-table { min-width: 0; }
+.rental-wrap .price-table th:first-child { width: 50%; }
+@media(max-width: 640px) { .tabs { flex-wrap: wrap; } .tab-btn { padding: 10px 12px; } }
+
+.single-visits {grid-template-columns: repeat(4,minmax(0,1fr)); gap:12px; overflow-x:auto;}
+.single-visits .card {padding:14px 12px; min-width:0;}
+.single-visits .card-price {font-size:clamp(12px,1.8vw,19px); white-space:nowrap;}
+.single-visits .card-note {line-height:1.5;}
+.guest-gift {display:block; color:#F0803B; font-size:11px; font-weight:600; margin-top:4px;}
+@media(max-width:700px){.single-visits {grid-template-columns:repeat(4,minmax(155px,1fr));}.single-visits .card-price{font-size:16px;}}
+
+/* COMPACT RENTAL LAYOUT */
+.mini-section-title {
+  font-family: 'Unbounded', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #5C6937;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  margin-bottom: 10px;
+}
+.rental-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin-bottom:20px;
+}
+.compact-block {min-width:0;}
+.rental-wrap.compact {margin-bottom:0;}
+.rental-wrap.compact .price-table {font-size:12px; border-radius:10px; overflow:hidden; min-width:0;}
+.rental-wrap.compact .price-table th {padding:9px 12px; font-size:10px;}
+.rental-wrap.compact .price-table td {padding:10px 12px;}
+.rental-wrap.compact .price-table th:first-child {width:44%;}
+.compact-label {margin: 0 0 8px; font-size:10px;}
+#t2 .info-box {margin-top: 4px;}
+@media(max-width: 760px){
+  .rental-grid {grid-template-columns:1fr; gap:12px;}
+}
+
+.tabs {flex-wrap:wrap;}
 </style>
 </head>
 <body>
-
 <div class="header">
-  <div class="header-top">
-    <h1>YOGA SPACE · ПЯТНИЦКАЯ</h1>
-    <div class="header-sub">Прайс для администраторов · обновлён 16 ноября 2026</div>
-  </div>
-  <div class="tabs">
-    <button class="tab-btn active" onclick="showTab('t1', this)">Занятия и скидки</button>
-    <button class="tab-btn" onclick="showTab('t2', this)">Аренда и мини-группы</button>
-  </div>
+<div class="header-top">
+<h1>YOGA SPACE · ПЯТНИЦКАЯ</h1>
+<div class="header-sub">Прайс для администраторов · обновлён 18 декабря 2026</div>
 </div>
-
+<div class="tabs">
+<button class="tab-btn active" onclick="showTab('t1', this)">Групповые занятия</button>
+<button class="tab-btn" onclick="showTab('t4', this)">Индивидуальные занятия</button><button class="tab-btn" onclick="showTab('t2', this)">Аренда</button>
+<button class="tab-btn" onclick="showTab('t3', this)">Частные мероприятия</button>
+</div>
+</div>
 <div class="content">
-
 <!-- ===== TAB 1 ===== -->
-<div id="t1" class="tab-panel active">
-
-  <div class="section-title">Разовые посещения</div>
-  <div class="cards">
-    <div class="card">
-      <div class="card-label">Пробное занятие</div>
-      <div class="card-price">1 000 <span>₽</span></div>
-      <div class="card-note">одно на все направления, не повторяется</div>
-    </div>
-    <div class="card">
-      <div class="card-label">Разовое занятие</div>
-      <div class="card-price">1 700 <span>₽</span></div>
-      <div class="card-note">в том числе майсор — действует только на Пятницкой</div>
-    </div>
-    <div class="card">
-      <div class="card-label">Разовое для друга</div>
-      <div class="card-price">500 <span>₽</span></div>
-      <div class="card-note">по акции «Приведи друга»</div>
-    </div>
-    <div class="card">
-      <div class="card-label">Индивидуальное</div>
-      <div class="card-price">7 000 / 7 500 <span>₽</span></div>
-      <div class="card-note">1 час / 1,5 часа</div>
-    </div>
-  </div>
-
-  <div class="section-title">Абонементы — групповые занятия</div>
-  <div class="table-wrap"><table class="price-table">
-    <thead>
-      <tr>
-        <th>Абонемент</th>
-        <th class="right">Пятницкая</th>
-        <th class="right">За занятие</th>
-        <th class="right">NEXT −10%</th>
-        <th class="right" style="background:#F0803B">−30%<br><span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:10px">до тех. открытия</span></th>
-        <th class="right" style="background:#7d8a4e">−20%<br><span style="font-weight:400;text-transform:none;letter-spacing:0;font-size:10px">до 12 декабря</span></th>
-        <th class="right" style="background:#d94f4f">Срок с 1 декабря</th>
-        <th class="right">Три студии <span style="font-weight:400;text-transform:none;letter-spacing:0">(без Никитской)</span></th>
-        <th class="right">Все студии</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr class="section-row"><td colspan="9">По количеству занятий</td></tr>
-      <tr><td>1 занятие</td><td class="right price-num">1 700 ₽</td><td class="right price-per">1 700 ₽</td><td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td></tr>
-      <tr><td>5 занятий</td><td class="right price-num">7 500 ₽</td><td class="right price-per">1 500 ₽</td><td class="right dash">—</td><td class="right price-orange">5 250 ₽<br><span class="price-per">1 050 / зан.</span></td><td class="right price-green">6 000 ₽<br><span class="price-per">1 200 / зан.</span></td><td class="right"><span style="color:#d94f4f;font-weight:700">4 недели</span><br><span class="price-per" style="text-decoration:line-through">5 недель</span></td><td class="right price-num">8 600 ₽<br><span class="price-per">1 720 / зан.</span></td><td class="right price-num">9 500 ₽<br><span class="price-per">1 900 / зан.</span></td></tr>
-      <tr><td>10 занятий</td><td class="right price-num">13 900 ₽</td><td class="right price-per">1 390 ₽</td><td class="right price-num">12 510 ₽<br><span class="price-per">1 251 / зан.</span></td><td class="right price-orange">9 730 ₽<br><span class="price-per">973 / зан.</span></td><td class="right price-green">11 120 ₽<br><span class="price-per">1 112 / зан.</span></td><td class="right"><span style="color:#d94f4f;font-weight:700">7 недель</span><br><span class="price-per" style="text-decoration:line-through">10 недель</span></td><td class="right price-num">15 900 ₽<br><span class="price-per">1 590 / зан.</span></td><td class="right price-num">17 000 ₽<br><span class="price-per">1 700 / зан.</span></td></tr>
-      <tr><td>20 занятий</td><td class="right price-num">24 900 ₽</td><td class="right price-per">1 245 ₽</td><td class="right price-num">22 410 ₽<br><span class="price-per">1 121 / зан.</span></td><td class="right price-orange">17 430 ₽<br><span class="price-per">872 / зан.</span></td><td class="right price-green">19 920 ₽<br><span class="price-per">996 / зан.</span></td><td class="right"><span style="color:#d94f4f;font-weight:700">14 недель</span><br><span class="price-per" style="text-decoration:line-through">20 недель</span></td><td class="right price-num">28 600 ₽<br><span class="price-per">1 430 / зан.</span></td><td class="right price-num">30 300 ₽<br><span class="price-per">1 515 / зан.</span></td></tr>
-      <tr class="section-row"><td colspan="9">Безлимиты</td></tr>
-      <tr><td>Безлимит 1 месяц</td><td class="right price-num">20 000 ₽</td><td class="right dash">—</td><td class="right price-num">18 000 ₽</td><td class="right price-orange">14 000 ₽</td><td class="right price-green">16 000 ₽</td><td class="right price-per">без изменений</td><td class="right dash">—</td><td class="right price-num">23 000 ₽</td></tr>
-      <tr><td>Безлимит 3 месяца</td><td class="right price-num">49 500 ₽</td><td class="right dash">—</td><td class="right price-num">44 550 ₽</td><td class="right price-orange">34 650 ₽</td><td class="right price-green">39 600 ₽</td><td class="right price-per">без изменений</td><td class="right dash">—</td><td class="right price-num">57 000 ₽</td></tr>
-      <tr><td>Безлимит 6 месяцев</td><td class="right price-num">92 000 ₽</td><td class="right dash">—</td><td class="right price-num">82 800 ₽</td><td class="right price-orange">64 400 ₽</td><td class="right price-green">73 600 ₽</td><td class="right price-per">без изменений</td><td class="right dash">—</td><td class="right price-num">102 000 ₽</td></tr>
-      <tr><td>Безлимит 12 месяцев</td><td class="right price-num">128 000 ₽</td><td class="right dash">—</td><td class="right price-num">115 200 ₽</td><td class="right price-orange">89 600 ₽</td><td class="right price-green">102 400 ₽</td><td class="right price-per">без изменений</td><td class="right dash">—</td><td class="right price-num">150 000 ₽</td></tr>
-      <tr class="section-row"><td colspan="9">Майсор — безлимиты</td></tr>
-      <tr>
-        <td>Безлимит майсор 1 месяц</td>
-        <td class="right price-num">10 800 ₽<br><span style="color:#d94f4f;font-weight:700;font-size:11px">8 640 ₽ по DENIS</span></td>
-        <td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td>
-        <td class="right price-per">без изменений</td>
-        <td class="right dash">—</td><td class="right dash">—</td>
-      </tr>
-      <tr>
-        <td>Безлимит майсор 3 месяца</td>
-        <td class="right price-num">29 500 ₽<br><span style="color:#d94f4f;font-weight:700;font-size:11px">23 600 ₽ по DENIS</span></td>
-        <td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td><td class="right dash">—</td>
-        <td class="right price-per">без изменений</td>
-        <td class="right dash">—</td><td class="right dash">—</td>
-      </tr>
-    </tbody>
-  </table></div>
-
-  <div class="info-box red">
-    <div class="info-box-title">Промокод DENIS — −20% на майсор</div>
-    <ul>
-      <li>Действует <b>до конца года</b> на безлимиты майсора: <b>8 640 ₽</b> вместо 10 800 ₽ и <b>23 600 ₽</b> вместо 29 500 ₽.</li>
-      <li><b>Только для гостей Дениса Баранова.</b> Гость называет промокод <b>DENIS</b>.</li>
-      <li>На групповые абонементы, разовые и индивидуальные не распространяется.</li>
-    </ul>
-  </div>
-
-  <div class="info-box orange">
-    <div class="info-box-title">Скидки открытия — на что действуют</div>
-    <ul>
-      <li><b>−30%</b> — до технического открытия. <b>−20%</b> — до 12 декабря.</li>
-      <li>Обе скидки действуют только на <b>абонементы Пятницкой</b>: и на занятия, и на безлимиты.</li>
-      <li><b>Не действуют</b> на абонементы в три студии и во все студии, на разовое занятие, майсор и индивидуальные.</li>
-      <li>Цены в колонках — итоговые, называем гостю именно их.</li>
-    </ul>
-  </div>
-
-  <div class="info-box">
-    <div class="info-box-title">Как объяснять сетку</div>
-    <ul>
-      <li><b>Одна студия</b> — Пятницкая, Дмитровка или Мясницкая, цена одинаковая.</li>
-      <li><b>Три студии</b> — Дмитровка + Мясницкая + Пятницкая, без Никитской. Это +15% к цене одной студии.</li>
-      <li><b>Все студии</b> — по количеству занятий стоят как Никитская, но в прайсе это отдельная позиция.</li>
-      <li>Абонемента <b>только на две студии</b> больше нет. <b>Безлимита в три студии</b> тоже нет — либо одна, либо все.</li>
-      <li>Безлимит во все студии дороже Никитской, это своя цена.</li>
-      <li><b>Майсор</b> продаём только в одну студию — он привязан к преподавателю. Абонемент майсора на Пятницкой действует только на Пятницкой, скидки открытия и NEXT на него не распространяются.</li>
-    </ul>
-  </div>
-
-  <div class="section-title">Сроки действия и заморозка</div>
-  <div class="table-wrap"><table class="price-table">
-    <thead>
-      <tr>
-        <th>Абонемент</th>
-        <th class="center">Куплен по 30 ноября</th>
-        <th class="center" style="background:#d94f4f">Куплен с 1 декабря</th>
-        <th class="center">Заморозка</th>
-        <th class="center">Занятий в неделю</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr class="section-row"><td colspan="5">По количеству занятий</td></tr>
-      <tr><td>5 занятий</td><td class="center price-per">5 недель</td><td class="center"><span style="color:#d94f4f;font-weight:700">4 недели</span></td><td class="center">7 дней</td><td class="center price-per">1,25</td></tr>
-      <tr><td>10 занятий</td><td class="center price-per">10 недель</td><td class="center"><span style="color:#d94f4f;font-weight:700">7 недель</span></td><td class="center">14 дней</td><td class="center price-per">1,4</td></tr>
-      <tr><td>20 занятий</td><td class="center price-per">20 недель</td><td class="center"><span style="color:#d94f4f;font-weight:700">14 недель</span></td><td class="center">4 недели</td><td class="center price-per">1,4</td></tr>
-      <tr class="section-row"><td colspan="5">Безлимиты</td></tr>
-      <tr><td>Безлимит 1 месяц</td><td class="center price-per">30 дней</td><td class="center price-per">без изменений</td><td class="center">7 дней</td><td class="center dash">—</td></tr>
-      <tr><td>Безлимит 3 месяца</td><td class="center price-per">90 дней</td><td class="center price-per">без изменений</td><td class="center">14 дней</td><td class="center dash">—</td></tr>
-      <tr><td>Безлимит 6 месяцев</td><td class="center price-per">180 дней</td><td class="center price-per">без изменений</td><td class="center">4 недели</td><td class="center dash">—</td></tr>
-      <tr><td>Безлимит 12 месяцев</td><td class="center price-per">365 дней</td><td class="center price-per">без изменений</td><td class="center">6 недель</td><td class="center dash">—</td></tr>
-      <tr class="section-row"><td colspan="5">Запись на класс</td></tr>
-      <tr><td><b>Отмена записи</b></td><td class="center price-per">за 4 часа</td><td class="center"><span style="color:#d94f4f;font-weight:700">за 8 часов</span></td><td class="center dash">—</td><td class="center dash">—</td></tr>
-    </tbody>
-  </table></div>
-
-  <div class="info-box red">
-    <div class="info-box-title">Что меняется с 1 декабря</div>
-    <ul>
-      <li><b>Сроки короче, цены прежние.</b> Посыл для гостя: «Цены не повышаем. Хотим, чтобы практика оставалась доступной и регулярной».</li>
-      <li>Абонементы, купленные <b>по 30 ноября включительно</b>, действуют по старым срокам до конца.</li>
-      <li><b>Отмена записи — за 8 часов</b> вместо 4, для всех гостей независимо от даты покупки абонемента. Заранее не анонсируем, просто меняем правило. Первое время делаем исключения для тех, кто привык к старому сроку.</li>
-      <li><b>Платное продление</b> выносим в раздел цен на сайте — при коротких сроках оно нужно гостям.</li>
-    </ul>
-  </div>
-
-  <div class="section-title">Индивидуальные занятия (1 человек)</div>
-  <div class="table-wrap"><table class="price-table">
-    <thead>
-      <tr><th>Формат</th><th class="right">Стоимость</th><th class="right">За занятие</th><th>Примечание</th></tr>
-    </thead>
-    <tbody>
-      <tr class="section-row"><td colspan="4">Разовые</td></tr>
-      <tr><td>1 занятие, 1 час</td><td class="right price-num">7 000 ₽</td><td class="right price-per">7 000 ₽</td><td></td></tr>
-      <tr><td>1 занятие, 1,5 часа</td><td class="right price-num">7 500 ₽</td><td class="right price-per">7 500 ₽</td><td></td></tr>
-      <tr class="section-row"><td colspan="4">Абонементы</td></tr>
-      <tr><td>5 занятий, 1 час</td><td class="right price-num">32 000 ₽</td><td class="right price-per">6 400 ₽</td><td></td></tr>
-      <tr><td>5 занятий, 1,5 часа</td><td class="right price-num">35 000 ₽</td><td class="right price-per">7 000 ₽</td><td></td></tr>
-      <tr><td>10 занятий, 1 час</td><td class="right price-num">58 000 ₽</td><td class="right price-per">5 800 ₽</td><td></td></tr>
-      <tr><td>10 занятий, 1,5 часа</td><td class="right price-num">65 000 ₽</td><td class="right price-per">6 500 ₽</td><td></td></tr>
-      <tr class="section-row"><td colspan="4">Отдельные позиции</td></tr>
-      <tr><td>С Ксенией, 1,5 часа</td><td class="right price-num">7 500 ₽</td><td class="right price-per">7 500 ₽</td><td class="price-per">цена одинаковая во всех студиях</td></tr>
-      <tr><td>3 занятия по 1 часу — для новых гостей</td><td class="right price-num">15 000 ₽</td><td class="right price-per">5 000 ₽</td><td class="price-per">только для тех, кто ещё не занимался индивидуально</td></tr>
-    </tbody>
-  </table></div>
-  <div class="info-box">
-    <div class="info-box-title">Важно</div>
-    <p>Индивидуальные — <b>для одного человека</b> и <b>только в одну студию</b>: здесь привязка к преподавателю. На Пятницкой цены как на Дмитровке и Мясницкой.</p>
-  </div>
-
-  <div class="section-title">Скидки</div>
-  <div class="grid2">
-    <div class="info-box orange">
-      <div class="info-box-title"><span class="badge badge-orange">Открытие −30%</span> <span class="badge badge-green">затем −20%</span></div>
-      <p><b>−30%</b> — до технического открытия Пятницкой. Дальше <b>−20%</b> — до 12 декабря.<br>Обе скидки <b>не распространяются</b> на общие абонементы — в три студии и во все студии.</p>
-    </div>
-    <div class="info-box">
-      <div class="info-box-title"><span class="badge badge-green">FIRST −20%</span></div>
-      <p>На первый абонемент после пробного занятия. Без изменений.</p>
-    </div>
-    <div class="info-box">
-      <div class="info-box-title"><span class="badge badge-green">NEXT −10%</span></div>
-      <p>На следующий абонемент, пока действует текущий. Работает <b>от 10 занятий и выше</b> и на безлимитах. <b>На майсор не распространяется.</b></p>
-    </div>
-    <div class="info-box">
-      <div class="info-box-title"><span class="badge badge-gray">Отзыв −10%</span></div>
-      <p>Гость показывает опубликованный отзыв. Не суммируется с FIRST.</p>
-    </div>
-  </div>
-
-  <div class="info-box red">
-    <div class="info-box-title">Правила применения скидок</div>
-    <ul>
-            <li>Скидка за отзыв <b>не суммируется</b> с FIRST.</li>
-      <li>Пробное занятие — <b>одно на все направления</b>, не повторяется. 1 000 ₽.</li>
-      <li>NEXT −10% — только <b>от 10 занятий</b> и на безлимитах. На 5 занятий, разовое и майсор не действует.</li>
-      <li>Скидки открытия (−30%, затем −20%) не работают на абонементах в три и во все студии.</li>
-    </ul>
-  </div>
-
+<div class="tab-panel active" id="t1">
+<div class="section-title">Разовые посещения</div>
+<div class="cards single-visits"><div class="card">
+<div class="card-label">Разовое занятие</div>
+<div class="card-price">1 700 <span>₽</span></div>
+<div class="card-note">в том числе майсор — действует только на Пятницкой</div>
 </div>
-
+<div class="card">
+<div class="card-label">Пробное занятие</div>
+<div class="card-price">1 000 <span>₽</span></div>
+<div class="card-note">одно на все направления, не повторяется</div>
+</div>
+<div class="card">
+<div class="card-label">Пробное для друга</div>
+<div class="card-price">500 <span>₽</span></div>
+<div class="card-note">По акции «Приведи друга». Если друг купит абонемент в день пробного посещения, подарим пригласившему 1 занятие на его абонемент.</div>
+</div>
+<div class="card" onclick="showTab('t4', document.querySelector(&quot;.tab-btn[onclick*=t4]&quot;))" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}" role="button" style="cursor:pointer" tabindex="0">
+<div class="card-label">Индивидуальное</div>
+<div class="card-price">7 000 / 7 500 <span>₽</span></div>
+<div class="card-note">1 час / 1,5 часа</div>
+</div>
+</div>
+<div class="section-title">Абонементы — групповые занятия</div>
+<div class="table-wrap"><table class="price-table"><thead><tr><th>Абонемент</th><th class="right">Цена</th><th class="right" style="background:#F0803B">FIRST −20%</th><th class="right">NEXT −10%</th><th class="center">Срок</th><th class="center">Заморозка</th></tr></thead><tbody><tr class="section-row"><td colspan="6">Пятницкая</td></tr><tr><td>5 занятий</td><td class="right price-num">7 500 ₽<br/><span class="price-per">1 500 ₽ / зан.</span></td><td class="right price-orange">6 000 ₽<br/><span class="price-per">1 200 ₽ / зан.</span></td><td class="right dash">—</td><td class="center">4 нед.</td><td class="center">1 нед.</td></tr><tr><td>10 занятий</td><td class="right price-num">13 900 ₽<br/><span class="price-per">1 390 ₽ / зан.</span></td><td class="right price-orange">11 120 ₽<br/><span class="price-per">1 112 ₽ / зан.</span></td><td class="right price-green">12 510 ₽<br/><span class="price-per">1 251 ₽ / зан.</span></td><td class="center">8 нед.</td><td class="center">2 нед.</td></tr><tr><td>20 занятий<span class="guest-gift">1 гостевой визит в подарок</span></td><td class="right price-num">24 900 ₽<br/><span class="price-per">1 245 ₽ / зан.</span></td><td class="right price-orange">19 920 ₽<br/><span class="price-per">996 ₽ / зан.</span></td><td class="right price-green">22 410 ₽<br/><span class="price-per">1 121 ₽ / зан.</span></td><td class="center">16 нед.</td><td class="center">4 нед.</td></tr><tr><td>Безлимит 1 месяц</td><td class="right price-num">20 000 ₽</td><td class="right price-orange">16 000 ₽</td><td class="right price-green">18 000 ₽</td><td class="center">30 дн.</td><td class="center">1 нед.</td></tr><tr><td>Безлимит 3 месяца</td><td class="right price-num">49 500 ₽<br/><span class="price-per">16 500 ₽ / мес.</span></td><td class="right price-orange">39 600 ₽<br/><span class="price-per">13 200 ₽ / мес.</span></td><td class="right price-green">44 550 ₽<br/><span class="price-per">14 850 ₽ / мес.</span></td><td class="center">90 дн.</td><td class="center">2 нед.</td></tr><tr><td>Безлимит 6 месяцев</td><td class="right price-num">92 000 ₽<br/><span class="price-per">15 333 ₽ / мес.</span></td><td class="right price-orange">73 600 ₽<br/><span class="price-per">12 267 ₽ / мес.</span></td><td class="right price-green">82 800 ₽<br/><span class="price-per">13 800 ₽ / мес.</span></td><td class="center">180 дн.</td><td class="center">4 нед.</td></tr><tr><td>Безлимит 12 месяцев</td><td class="right price-num">128 000 ₽<br/><span class="price-per">10 667 ₽ / мес.</span></td><td class="right price-orange">102 400 ₽<br/><span class="price-per">8 533 ₽ / мес.</span></td><td class="right price-green">115 200 ₽<br/><span class="price-per">9 600 ₽ / мес.</span></td><td class="center">365 дн.</td><td class="center">6 нед.</td></tr><tr class="section-row"><td colspan="6">Майсор — безлимиты</td></tr><tr><td>Майсор 1 мес.</td><td class="right price-num">10 800 ₽</td><td class="right dash">—</td><td class="right dash">—</td><td class="center">1 мес.</td><td class="center">1 нед.</td></tr><tr><td>Майсор 3 мес.</td><td class="right price-num">29 500 ₽</td><td class="right dash">—</td><td class="right dash">—</td><td class="center">3 мес.</td><td class="center">3 нед.</td></tr><tr class="section-row"><td colspan="6">Три студии</td></tr><tr><td>5 занятий</td><td class="right price-num">8 600 ₽<br/><span class="price-per">1 720 ₽ / зан.</span></td><td class="right price-orange">6 880 ₽<br/><span class="price-per">1 376 ₽ / зан.</span></td><td class="right dash">—</td><td class="center">4 нед.</td><td class="center">1 нед.</td></tr><tr><td>10 занятий</td><td class="right price-num">15 900 ₽<br/><span class="price-per">1 590 ₽ / зан.</span></td><td class="right price-orange">12 720 ₽<br/><span class="price-per">1 272 ₽ / зан.</span></td><td class="right price-green">14 310 ₽<br/><span class="price-per">1 431 ₽ / зан.</span></td><td class="center">8 нед.</td><td class="center">2 нед.</td></tr><tr><td>20 занятий<span class="guest-gift">1 гостевой визит в подарок</span></td><td class="right price-num">28 600 ₽<br/><span class="price-per">1 430 ₽ / зан.</span></td><td class="right price-orange">22 880 ₽<br/><span class="price-per">1 144 ₽ / зан.</span></td><td class="right price-green">25 740 ₽<br/><span class="price-per">1 287 ₽ / зан.</span></td><td class="center">16 нед.</td><td class="center">4 нед.</td></tr><tr class="section-row"><td colspan="6">Все студии</td></tr><tr><td>5 занятий</td><td class="right price-num">9 500 ₽<br/><span class="price-per">1 900 ₽ / зан.</span></td><td class="right price-orange">7 600 ₽<br/><span class="price-per">1 520 ₽ / зан.</span></td><td class="right dash">—</td><td class="center">4 нед.</td><td class="center">1 нед.</td></tr><tr><td>10 занятий</td><td class="right price-num">17 000 ₽<br/><span class="price-per">1 700 ₽ / зан.</span></td><td class="right price-orange">13 600 ₽<br/><span class="price-per">1 360 ₽ / зан.</span></td><td class="right price-green">15 300 ₽<br/><span class="price-per">1 530 ₽ / зан.</span></td><td class="center">7 нед.</td><td class="center">2 нед.</td></tr><tr><td>20 занятий<span class="guest-gift">1 гостевой визит в подарок</span></td><td class="right price-num">30 300 ₽<br/><span class="price-per">1 515 ₽ / зан.</span></td><td class="right price-orange">24 240 ₽<br/><span class="price-per">1 212 ₽ / зан.</span></td><td class="right price-green">27 270 ₽<br/><span class="price-per">1 364 ₽ / зан.</span></td><td class="center">14 нед.</td><td class="center">4 нед.</td></tr><tr><td>Безлимит 1 месяц</td><td class="right price-num">23 000 ₽</td><td class="right price-orange">18 400 ₽</td><td class="right price-green">20 700 ₽</td><td class="center">30 дн.</td><td class="center">1 нед.</td></tr><tr><td>Безлимит 3 месяца</td><td class="right price-num">57 000 ₽<br/><span class="price-per">19 000 ₽ / мес.</span></td><td class="right price-orange">45 600 ₽<br/><span class="price-per">15 200 ₽ / мес.</span></td><td class="right price-green">51 300 ₽<br/><span class="price-per">17 100 ₽ / мес.</span></td><td class="center">90 дн.</td><td class="center">2 нед.</td></tr><tr><td>Безлимит 6 месяцев</td><td class="right price-num">102 000 ₽<br/><span class="price-per">17 000 ₽ / мес.</span></td><td class="right price-orange">81 600 ₽<br/><span class="price-per">13 600 ₽ / мес.</span></td><td class="right price-green">91 800 ₽<br/><span class="price-per">15 300 ₽ / мес.</span></td><td class="center">180 дн.</td><td class="center">4 нед.</td></tr><tr><td>Безлимит 12 месяцев</td><td class="right price-num">150 000 ₽<br/><span class="price-per">12 500 ₽ / мес.</span></td><td class="right price-orange">120 000 ₽<br/><span class="price-per">10 000 ₽ / мес.</span></td><td class="right price-green">135 000 ₽<br/><span class="price-per">11 250 ₽ / мес.</span></td><td class="center">365 дн.</td><td class="center">6 нед.</td></tr></tbody></table></div>
+<div class="info-box red">
+<div class="info-box-title">Промокод DENIS — −20% на майсор</div>
+<ul>
+<li>Действует <b>до конца года</b> на безлимиты майсора: <b>8 640 ₽</b> вместо 10 800 ₽ и <b>23 600 ₽</b> вместо 29 500 ₽.</li>
+<li><b>Только для гостей Дениса Баранова.</b> Гость называет промокод <b>DENIS</b>.</li>
+<li>На групповые абонементы, разовые и индивидуальные не распространяется.</li>
+</ul>
+</div>
+<div class="info-box">
+<div class="info-box-title">Как объяснять сетку</div>
+<ul>
+<li><b>Одна студия</b> — Пятницкая, Дмитровка или Мясницкая, цена одинаковая.</li>
+<li><b>Три студии</b> — Дмитровка + Мясницкая + Пятницкая, без Никитской. Это +15% к цене одной студии.</li>
+<li><b>Все студии</b> — по количеству занятий стоят как Никитская, но в прайсе это отдельная позиция.</li>
+<li>Абонемента <b>только на две студии</b> больше нет. <b>Безлимита в три студии</b> тоже нет — либо одна, либо все.</li>
+<li>Безлимит во все студии дороже Никитской, это своя цена.</li>
+<li>Майсор продаём только в одну студию — он привязан к преподавателю. FIRST и NEXT на майсор не распространяются.</li>
+</ul>
+</div>
+<div class="section-title">Сроки действия и заморозка</div>
+<div class="info-box"><div class="info-box-title">Сроки и отмена записи</div><p>Актуальные сроки и заморозка указаны в таблице выше. Абонементы, купленные по 30 ноября включительно, действуют по прежним условиям. Отмена записи — не позднее чем за 8 часов до начала занятия.</p></div>
+<div class="section-title">Скидки</div>
+<div class="grid2">
+<div class="info-box">
+<div class="info-box-title"><span class="badge badge-green">FIRST −20%</span></div>
+<p>На первый абонемент после пробного занятия: Пятницкая, три студии и все студии. На майсор не распространяется.</p>
+</div>
+<div class="info-box">
+<div class="info-box-title"><span class="badge badge-green">NEXT −10%</span></div>
+<p>На следующий абонемент, пока действует текущий: от 10 занятий и на безлимиты Пятницкой, трёх и всех студий (где доступны). На майсор не распространяется.</p>
+</div>
+<div class="info-box">
+<div class="info-box-title"><span class="badge badge-gray">Отзыв −10%</span></div>
+<p>Гость показывает опубликованный отзыв. Не суммируется ни с какими другими скидками.</p>
+</div>
+</div>
+<div class="info-box red">
+<div class="info-box-title">Правила применения скидок</div>
+<ul>
+<li>Скидка за отзыв <b>не суммируется ни с какими другими скидками</b>.</li>
+<li>Пробное занятие — <b>одно на все направления</b>, не повторяется. 1 000 ₽.</li>
+<li>NEXT −10% — только <b>от 10 занятий</b> и на безлимитах. На 5 занятий, разовое и майсор не действует.</li>
+</ul>
+</div>
+</div>
 <!-- ===== TAB 2 ===== -->
-<div id="t2" class="tab-panel">
-
-  <div class="section-title">Залы студии</div>
-  <div class="cards">
-    <div class="card">
-      <div class="card-label">Большой зал</div>
-      <div class="card-price">Вселенная</div>
-      <div class="card-note">до 36 человек</div>
-    </div>
-    <div class="card">
-      <div class="card-label">Средний зал</div>
-      <div class="card-price">Венера</div>
-      <div class="card-note">до 25 человек</div>
-    </div>
-    <div class="card">
-      <div class="card-label">Малый зал</div>
-      <div class="card-price">Меркурий</div>
-      <div class="card-note">до 10 человек</div>
-    </div>
-  </div>
-
-  <div class="section-title">Стоимость аренды</div>
-  <div class="table-wrap"><table class="price-table">
-    <thead>
-      <tr>
-        <th rowspan="2" style="vertical-align:bottom">Зал</th>
-        <th colspan="2" class="center">Индивид / мини-группа</th>
-        <th colspan="2" class="center">Группа</th>
-        <th colspan="2" class="center">Сотрудники</th>
-      </tr>
-      <tr>
-        <th class="right">1 час</th><th class="right">1,5 часа</th>
-        <th class="right">1 час</th><th class="right">1,5 часа</th>
-        <th class="right">1 час</th><th class="right">1,5 часа</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><b>Вселенная</b> <span class="price-per">до 36 чел.</span></td>
-        <td class="right price-num">4 500 ₽</td><td class="right price-num">6 500 ₽</td>
-        <td class="right price-num">7 000 ₽</td><td class="right price-num">9 000 ₽</td>
-        <td class="right price-green">2 500 ₽</td><td class="right price-green">3 500 ₽</td>
-      </tr>
-      <tr>
-        <td><b>Венера</b> <span class="price-per">до 25 чел.</span></td>
-        <td class="right price-num">4 000 ₽</td><td class="right price-num">5 500 ₽</td>
-        <td class="right price-num">5 500 ₽</td><td class="right price-num">7 500 ₽</td>
-        <td class="right price-green">2 500 ₽</td><td class="right price-green">3 500 ₽</td>
-      </tr>
-      <tr>
-        <td><b>Меркурий</b> <span class="price-per">до 10 чел.</span></td>
-        <td class="right price-num">3 000 ₽</td><td class="right price-num">4 000 ₽</td>
-        <td class="right price-num">3 000 ₽</td><td class="right price-num">4 000 ₽</td>
-        <td class="right price-green">2 500 ₽</td><td class="right price-green">3 500 ₽</td>
-      </tr>
-    </tbody>
-  </table></div>
-
-  <div class="grid2">
-    <div class="info-box">
-      <div class="info-box-title">Кто платит по тарифу «Сотрудники»</div>
-      <p>Действующие преподаватели и сотрудники любой студии Yoga Space. Цена одинаковая для всех трёх залов.</p>
-    </div>
-    <div class="info-box orange">
-      <div class="info-box-title">Чем отличаются тарифы</div>
-      <p><b>Индивид / мини-группа</b> — занятие один на один или небольшая группа. <b>Группа</b> — полноценный класс в зале.</p>
-    </div>
-  </div>
-
-  <div class="section-title">Мини-группы (до 4 человек)</div>
-  <div class="table-wrap"><table class="price-table">
-    <thead>
-      <tr>
-        <th>Сколько человек</th>
-        <th class="right">1 час — за класс</th>
-        <th class="right">На человека</th>
-        <th class="right">1,5 часа — за класс</th>
-        <th class="right">На человека</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>1 человек <span class="price-per">индивидуальное</span></td>
-        <td class="right price-num">7 000 ₽</td><td class="right price-per">7 000 ₽</td>
-        <td class="right price-num">7 500 ₽</td><td class="right price-per">7 500 ₽</td></tr>
-      <tr><td>2 человека</td>
-        <td class="right price-num">8 000 ₽</td><td class="right price-green">4 000 ₽</td>
-        <td class="right price-num">8 500 ₽</td><td class="right price-green">4 250 ₽</td></tr>
-      <tr><td>3 человека</td>
-        <td class="right price-num">9 000 ₽</td><td class="right price-green">3 000 ₽</td>
-        <td class="right price-num">9 500 ₽</td><td class="right price-green">3 167 ₽</td></tr>
-      <tr><td>4 человека <span class="price-per">максимум</span></td>
-        <td class="right price-num">10 000 ₽</td><td class="right price-green">2 500 ₽</td>
-        <td class="right price-num">10 500 ₽</td><td class="right price-green">2 625 ₽</td></tr>
-    </tbody>
-  </table></div>
-  <div class="info-box">
-    <div class="info-box-title">Как считается</div>
-    <ul>
-      <li>Берём цену индивидуального занятия и добавляем за каждого участника сверх первого: <b>+1 000 ₽</b> на часовом классе, <b>+500 ₽</b> на полуторачасовом. Итоговая сумма делится на всех поровну.</li>
-      <li>В классе может быть <b>до 4 человек</b>.</li>
-      <li>Аргумент для гостя: вдвоём заметно дешевле, а вчетвером выходит почти как обычное групповое занятие.</li>
-      <li>Коврики, пледы, полотенца, душевые принадлежности, вода и травяной чай входят в стоимость.</li>
-    </ul>
-  </div>
-
+<div class="tab-panel" id="t4"><div class="section-title">Индивидуальные занятия (1 человек)</div>
+<div class="table-wrap"><table class="price-table">
+<thead>
+<tr><th>Формат</th><th class="right">Стоимость</th><th class="right">За занятие</th><th>Примечание</th></tr>
+</thead>
+<tbody>
+<tr class="section-row"><td colspan="4">Разовые</td></tr>
+<tr><td>1 занятие, 1 час</td><td class="right price-num">7 000 ₽</td><td class="right price-per">7 000 ₽</td><td></td></tr>
+<tr><td>1 занятие, 1,5 часа</td><td class="right price-num">7 500 ₽</td><td class="right price-per">7 500 ₽</td><td></td></tr>
+<tr class="section-row"><td colspan="4">Абонементы</td></tr>
+<tr><td>5 занятий, 1 час</td><td class="right price-num">30 000 ₽</td><td class="right price-per">6 000 ₽</td><td></td></tr>
+<tr><td>5 занятий, 1,5 часа</td><td class="right price-num">33 000 ₽</td><td class="right price-per">6 600 ₽</td><td></td></tr>
+<tr><td>10 занятий, 1 час</td><td class="right price-num">55 000 ₽</td><td class="right price-per">5 500 ₽</td><td></td></tr>
+<tr><td>10 занятий, 1,5 часа</td><td class="right price-num">62 000 ₽</td><td class="right price-per">6 200 ₽</td><td></td></tr>
+<tr class="section-row"><td colspan="4">Отдельные позиции</td></tr>
+<tr><td>С Ксенией, 1,5 часа</td><td class="right price-num">7 500 ₽</td><td class="right price-per">7 500 ₽</td><td class="price-per">цена одинаковая во всех студиях</td></tr>
+<tr><td>3 занятия по 1 часу — для новых гостей</td><td class="right price-num">15 000 ₽</td><td class="right price-per">5 000 ₽</td><td class="price-per">только для тех, кто ещё не занимался индивидуально</td></tr>
+</tbody>
+</table></div>
+<div class="info-box">
+<div class="info-box-title">Важно</div>
+<p>Индивидуальные — <b>для одного человека</b> и <b>только в одну студию</b>: здесь привязка к преподавателю. На Пятницкой цены как на Дмитровке и Мясницкой.</p>
 </div>
-
+<div class="section-title">Мини-группы (до 4 человек)</div>
+<div class="table-wrap"><table class="price-table">
+<thead>
+<tr>
+<th>Сколько человек</th>
+<th class="right">1 час — за класс</th>
+<th class="right">На человека</th>
+<th class="right">1,5 часа — за класс</th>
+<th class="right">На человека</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>1 человек <span class="price-per">индивидуальное</span></td>
+<td class="right price-num">7 000 ₽</td><td class="right price-per">7 000 ₽</td>
+<td class="right price-num">7 500 ₽</td><td class="right price-per">7 500 ₽</td></tr>
+<tr><td>2 человека</td>
+<td class="right price-num">8 000 ₽</td><td class="right price-green">4 000 ₽</td>
+<td class="right price-num">8 500 ₽</td><td class="right price-green">4 250 ₽</td></tr>
+<tr><td>3 человека</td>
+<td class="right price-num">9 000 ₽</td><td class="right price-green">3 000 ₽</td>
+<td class="right price-num">9 500 ₽</td><td class="right price-green">3 167 ₽</td></tr>
+<tr><td>4 человека <span class="price-per">максимум</span></td>
+<td class="right price-num">10 000 ₽</td><td class="right price-green">2 500 ₽</td>
+<td class="right price-num">10 500 ₽</td><td class="right price-green">2 625 ₽</td></tr>
+</tbody>
+</table></div>
+<div class="info-box">
+<div class="info-box-title">Как считается</div>
+<ul>
+<li>Итоговая стоимость класса указана в таблице и делится на всех участников поровну.</li>
+<li>В классе может быть <b>до 4 человек</b>.</li>
+<li>Аргумент для гостя: вдвоём заметно дешевле, а вчетвером выходит почти как обычное групповое занятие.</li>
+<li>Коврики, пледы, полотенца, душевые принадлежности, вода и травяной чай входят в стоимость.</li>
+</ul>
 </div>
-
+</div><div class="tab-panel" id="t2">
+<div class="section-title">Залы студии</div>
+<div class="cards">
+<div class="card">
+<div class="card-label">Большой зал</div>
+<div class="card-price">Вселенная</div>
+<div class="card-note">до 40 человек</div>
+</div>
+<div class="card">
+<div class="card-label">Средний зал</div>
+<div class="card-price">Венера</div>
+<div class="card-note">до 20 человек</div>
+</div>
+<div class="card">
+<div class="card-label">Малый зал</div>
+<div class="card-price">Меркурий</div>
+<div class="card-note">до 5 человек</div>
+</div>
+</div>
+<div class="rental-grid">
+<div class="compact-block">
+<div class="mini-section-title">Аренда для индивидуальных занятий</div>
+<div class="table-wrap rental-wrap compact"><table class="price-table"><thead><tr><th>Зал</th><th class="right">1 час</th><th class="right">1,5 часа</th></tr></thead><tbody><tr><td><b>Вселенная</b></td><td class="right price-num">4 500 ₽</td><td class="right price-num">6 500 ₽</td></tr><tr><td><b>Венера</b></td><td class="right price-num">4 000 ₽</td><td class="right price-num">5 000 ₽</td></tr><tr><td><b>Меркурий</b></td><td class="right price-num">3 000 ₽</td><td class="right price-num">4 000 ₽</td></tr></tbody></table></div>
+</div>
+<div class="compact-block">
+<div class="mini-section-title">Аренда для групповых занятий</div>
+<div class="table-wrap rental-wrap compact"><table class="price-table"><thead><tr><th>Зал</th><th class="right">1 час</th><th class="right">1,5 часа</th></tr></thead><tbody><tr><td><b>Вселенная</b></td><td class="right price-num">7 000 ₽</td><td class="right price-num">9 000 ₽</td></tr><tr><td><b>Венера</b></td><td class="right price-num">5 500 ₽</td><td class="right price-num">7 500 ₽</td></tr><tr><td><b>Меркурий</b></td><td class="right price-num">4 000 ₽</td><td class="right price-num">5 000 ₽</td></tr></tbody></table></div>
+</div>
+</div>
+<div class="mini-section-title">Аренда для сотрудников Yoga Space</div>
+<div class="rental-grid">
+<div class="compact-block">
+<div class="label-row compact-label">Индивидуальные занятия</div>
+<div class="table-wrap rental-wrap compact"><table class="price-table"><thead><tr><th>Зал</th><th class="right">1 час</th><th class="right">1,5 часа</th></tr></thead><tbody><tr><td><b>Венера</b></td><td class="right price-green">2 500 ₽</td><td class="right price-green">3 000 ₽</td></tr><tr><td><b>Меркурий</b></td><td class="right price-green">2 500 ₽</td><td class="right price-green">3 000 ₽</td></tr></tbody></table></div>
+</div>
+<div class="compact-block">
+<div class="label-row compact-label">Групповые занятия</div>
+<div class="table-wrap rental-wrap compact"><table class="price-table"><thead><tr><th>Зал</th><th class="right">1 час</th><th class="right">1,5 часа</th></tr></thead><tbody><tr><td><b>Вселенная</b></td><td class="right price-green">5 600 ₽</td><td class="right price-green">7 200 ₽</td></tr><tr><td><b>Венера</b></td><td class="right price-green">4 400 ₽</td><td class="right price-green">6 000 ₽</td></tr><tr><td><b>Меркурий</b></td><td class="right price-green">3 000 ₽</td><td class="right price-green">3 750 ₽</td></tr></tbody></table></div>
+</div>
+</div>
+</div>
+<div class="tab-panel" id="t3">
+<div class="table-wrap rental-wrap"><table class="price-table"><thead><tr><th>Количество участников</th><th class="right">1 час</th><th class="right">1,5 часа</th></tr></thead><tbody>
+<tr><td><b>3–5 человек</b></td><td class="right price-num">8 000 ₽</td><td class="right price-num">9 500 ₽</td></tr>
+<tr><td><b>До 10 человек</b></td><td class="right price-num">12 000 ₽</td><td class="right price-num">14 000 ₽</td></tr>
+<tr><td><b>До 20 человек</b></td><td class="right price-num">18 000 ₽</td><td class="right price-num">21 500 ₽</td></tr>
+</tbody></table></div>
+<div class="info-box"><div class="info-box-title">Что входит в стоимость</div><p>Цена указана за всю группу.</p><ul><li>Аренда зала, соответствующего размеру группы, или более просторного зала.</li><li>Работа преподавателя.</li><li>Всё необходимое оборудование для практики уже есть в зале: коврики, пледы и другой инвентарь.</li><li>Полотенца и средства ухода в душевых.</li><li>Вода, травяной чай и все удобства, доступные гостям студии Yoga Space.</li></ul></div>
+</div>
+</div>
 <script>
 function showTab(id, btn) {
   document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
@@ -556,6 +472,5 @@ function showTab(id, btn) {
   btn.classList.add('active');
 }
 </script>
-
 </body>
 </html>
